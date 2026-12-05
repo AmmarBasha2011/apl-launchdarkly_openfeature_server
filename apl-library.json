@@ -1,0 +1,20 @@
+{
+  "name": "launchdarkly_openfeature_server",
+  "package": "launchdarkly-openfeature-server",
+  "version": "1.0.0",
+  "title": "مكتبة launchdarkly_openfeature_server — مكتبة ld_openfeature للغة APL للغة APL",
+  "description": "مكتبة ld_openfeature للغة APL. كلمات عربية للغة APL تلف حزمة ld_openfeature.",
+  "entry": "launchdarkly_openfeature_server_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "launchdarkly-openfeature-server"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "launchdarkly_openfeature_server"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-launchdarkly_openfeature_server"
+}
